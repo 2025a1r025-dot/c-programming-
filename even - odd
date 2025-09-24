@@ -1,0 +1,10 @@
+//check number is even or odd using ternary operator 
+#include<stdio.h>
+int main(){ 
+    int num ;
+    printf(" enter the value of num ");
+    scanf("%d",&num);
+    (num%2==0)?printf("x is even "):printf("y is odd ");
+
+    return 0 ;
+}
